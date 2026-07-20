@@ -1,0 +1,10 @@
+# Runtime dependencies. Install with:
+#   python -m venv .venv && .venv/bin/pip install -r requirements.txt
+rich>=13.7
+xxhash>=3.4
+pycryptodome>=3.20
+PyMySQL>=1.1
+
+# Development / CI
+pytest>=8.0
+ruff>=0.5

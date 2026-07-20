@@ -1,0 +1,2002 @@
+-- Sample application query log for shard-key-analyzer.
+-- Each line is one query as VTGate would receive it.
+SELECT * FROM orders WHERE user_id = 1303549
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2808855
+SELECT * FROM orders WHERE user_id = 3990440
+SELECT * FROM orders WHERE user_id = 665424
+SELECT * FROM orders WHERE user_id = 3937521
+SELECT * FROM orders WHERE user_id = 2940367
+SELECT * FROM orders WHERE order_id = 900012060
+SELECT * FROM orders WHERE tenant_id = 'tenant-1515'
+SELECT * FROM orders WHERE user_id = 3381166
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 232282
+SELECT * FROM orders WHERE user_id = 2584758
+SELECT * FROM orders WHERE user_id = 3654549
+SELECT * FROM orders WHERE order_id = 900001234
+SELECT * FROM orders WHERE user_id = 2814888
+SELECT * FROM orders WHERE user_id = 586077
+SELECT * FROM orders WHERE user_id = 2528575
+SELECT * FROM orders WHERE user_id = 3090526
+SELECT * FROM orders WHERE user_id IN (3461656, 416340, 1751996, 3326875)
+SELECT * FROM orders WHERE order_id = 900013089
+SELECT * FROM orders WHERE user_id IN (1230999, 475783, 3700158, 804494)
+SELECT * FROM orders WHERE user_id = 2194849
+SELECT * FROM orders WHERE order_id = 900014459
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 515407
+SELECT * FROM orders WHERE order_id = 900009320
+SELECT * FROM orders WHERE user_id = 2634874
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3962357
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900013521
+SELECT * FROM orders WHERE user_id = 1003814
+SELECT * FROM orders WHERE user_id = 2373951
+SELECT * FROM orders WHERE user_id = 945494
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900008506
+SELECT * FROM orders WHERE user_id = 55222
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 3938129
+SELECT * FROM orders WHERE user_id = 3978907
+SELECT * FROM orders WHERE user_id = 3418570
+SELECT * FROM orders WHERE user_id IN (2955404, 3128883, 3419970, 3817971)
+SELECT * FROM orders WHERE user_id IN (1808549, 2473567, 2652854, 2287355)
+SELECT * FROM orders WHERE user_id = 2884134
+SELECT * FROM orders WHERE user_id = 3029697
+SELECT * FROM orders WHERE user_id = 13320
+SELECT * FROM orders WHERE order_id = 900016168
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (2605227, 393984, 637162, 3935942)
+SELECT * FROM orders WHERE user_id = 683876
+SELECT * FROM orders WHERE user_id = 2532413
+SELECT * FROM orders WHERE user_id = 1924452
+SELECT * FROM orders WHERE tenant_id = 'tenant-5899'
+SELECT * FROM orders WHERE user_id = 1235757
+SELECT * FROM orders WHERE user_id = 3473108
+SELECT * FROM orders WHERE user_id = 2658261
+SELECT * FROM orders WHERE user_id IN (2489808, 3395346, 316140, 280476)
+SELECT * FROM orders WHERE order_id = 900012916
+SELECT * FROM orders WHERE user_id IN (30673, 3922865, 2136294, 333524)
+SELECT * FROM orders WHERE user_id = 3836360
+SELECT * FROM orders WHERE user_id IN (3894274, 1597272, 2373951, 802154)
+SELECT * FROM orders WHERE user_id IN (1931079, 3469343, 1847640, 3166427)
+SELECT * FROM orders WHERE user_id IN (3500544, 1292576, 2660159, 961771)
+SELECT * FROM orders WHERE user_id IN (1691390, 3196509, 137085, 3357691)
+SELECT * FROM orders WHERE user_id IN (3292832, 3953452, 1264267, 1019598)
+SELECT * FROM orders WHERE user_id = 53730
+SELECT * FROM orders WHERE user_id = 2005210
+SELECT * FROM orders WHERE order_id = 900005257
+SELECT * FROM orders WHERE order_id = 900002429
+SELECT * FROM orders WHERE order_id = 900018289
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (3592029, 1522294, 3651898, 2495194)
+SELECT * FROM orders WHERE order_id = 900011862
+SELECT * FROM orders WHERE user_id = 327660
+SELECT * FROM orders WHERE user_id IN (2153876, 3979503, 3822989, 840474)
+SELECT * FROM orders WHERE user_id = 1285623
+SELECT * FROM orders WHERE order_id = 900002310
+SELECT * FROM orders WHERE tenant_id = 'tenant-6766'
+SELECT * FROM orders WHERE order_id = 900000379
+SELECT * FROM orders WHERE user_id = 261216
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE order_id = 900004107
+SELECT * FROM orders WHERE user_id = 2849148
+SELECT * FROM orders WHERE user_id IN (16079, 2340885, 3896967, 2772403)
+SELECT * FROM orders WHERE user_id = 2552037
+SELECT * FROM orders WHERE user_id IN (1467350, 85670, 877116, 2076195)
+SELECT * FROM orders WHERE user_id = 1665624
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900012057
+SELECT * FROM orders WHERE user_id IN (27198, 1882266, 2253202, 196475)
+SELECT * FROM orders WHERE user_id = 1090860
+SELECT * FROM orders WHERE user_id = 2769348
+SELECT * FROM orders WHERE user_id = 3535545
+SELECT * FROM orders WHERE user_id = 1253160
+SELECT * FROM orders WHERE user_id = 2743641
+SELECT * FROM orders WHERE user_id = 3077427
+SELECT * FROM orders WHERE user_id = 1056291
+SELECT * FROM orders WHERE user_id IN (1059380, 3601428, 3981906, 745900)
+SELECT * FROM orders WHERE user_id = 432786
+SELECT * FROM orders WHERE user_id = 2358513
+SELECT * FROM orders WHERE user_id IN (2959243, 103735, 2518302, 3882375)
+SELECT * FROM orders WHERE user_id = 1165100
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 1297535
+SELECT * FROM orders WHERE user_id = 1049255
+SELECT * FROM orders WHERE user_id = 1750767
+SELECT * FROM orders WHERE user_id = 2279832
+SELECT * FROM orders WHERE user_id = 3657226
+SELECT * FROM orders WHERE order_id = 900018007
+SELECT * FROM orders WHERE user_id = 1887586
+SELECT * FROM orders WHERE user_id IN (649076, 906403, 3765109, 1907873)
+SELECT * FROM orders WHERE user_id IN (2701725, 520972, 2279677, 1836266)
+SELECT * FROM orders WHERE user_id = 757754
+SELECT * FROM orders WHERE user_id IN (3718839, 1177363, 2417033, 234097)
+SELECT * FROM orders WHERE user_id = 480399
+SELECT * FROM orders WHERE user_id = 496801
+SELECT * FROM orders WHERE user_id = 2963398
+SELECT * FROM orders WHERE user_id = 1762704
+SELECT * FROM orders WHERE user_id = 744401
+SELECT * FROM orders WHERE user_id = 3383823
+SELECT * FROM orders WHERE user_id = 1088173
+SELECT * FROM orders WHERE user_id = 1558214
+SELECT * FROM orders WHERE user_id = 1926072
+SELECT * FROM orders WHERE user_id = 2517149
+SELECT * FROM orders WHERE user_id = 2601286
+SELECT * FROM orders WHERE order_id = 900000829
+SELECT * FROM orders WHERE user_id = 3084605
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 3244505
+SELECT * FROM orders WHERE user_id IN (617707, 3106345, 3077427, 3206567)
+SELECT * FROM orders WHERE user_id = 1257925
+SELECT * FROM orders WHERE order_id = 900002178
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE order_id = 900018298
+SELECT * FROM orders WHERE user_id IN (3545585, 3222872, 948364, 2749280)
+SELECT * FROM orders WHERE user_id = 3785867
+SELECT * FROM orders WHERE user_id = 1612782
+SELECT * FROM orders WHERE order_id = 900008894
+SELECT * FROM orders WHERE order_id = 900008436
+SELECT * FROM orders WHERE tenant_id = 'tenant-9156'
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 646227
+SELECT * FROM orders WHERE user_id = 3658235
+SELECT * FROM orders WHERE user_id = 1910462
+SELECT * FROM orders WHERE user_id IN (3803193, 1134001, 218918, 3486161)
+SELECT * FROM orders WHERE user_id = 3192938
+SELECT * FROM orders WHERE user_id IN (2665408, 1204798, 2033376, 1294578)
+SELECT * FROM orders WHERE user_id = 1945605
+SELECT * FROM orders WHERE order_id = 900001182
+SELECT * FROM orders WHERE user_id = 7455
+SELECT * FROM orders WHERE user_id = 2555982
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'tenant-5534'
+SELECT * FROM orders WHERE order_id = 900014552
+SELECT * FROM orders WHERE order_id = 900001540
+SELECT * FROM orders WHERE user_id = 3920573
+SELECT * FROM orders WHERE order_id = 900017680
+SELECT * FROM orders WHERE user_id IN (2642693, 251981, 1347499, 3211148)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900002331
+SELECT * FROM orders WHERE user_id = 1415410
+SELECT * FROM orders WHERE user_id IN (2331240, 3412093, 2574762, 1691390)
+SELECT * FROM orders WHERE user_id = 44804
+SELECT * FROM orders WHERE user_id = 2536225
+SELECT * FROM orders WHERE order_id = 900018222
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1737406
+SELECT * FROM orders WHERE order_id = 900005011
+SELECT * FROM orders WHERE order_id = 900006636
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2683592
+SELECT * FROM orders WHERE order_id = 900008764
+SELECT * FROM orders WHERE user_id = 2156150
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2816398
+SELECT * FROM orders WHERE user_id = 1252024
+SELECT * FROM orders WHERE user_id = 3861914
+SELECT * FROM orders WHERE user_id = 889413
+SELECT * FROM orders WHERE user_id = 2051197
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2923133
+SELECT * FROM orders WHERE user_id = 2740377
+SELECT * FROM orders WHERE user_id = 600222
+SELECT * FROM orders WHERE user_id = 1303396
+SELECT * FROM orders WHERE order_id = 900012992
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE order_id = 900005488
+SELECT * FROM orders WHERE user_id = 4899
+SELECT * FROM orders WHERE user_id = 739167
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 1459278
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 87656
+SELECT * FROM orders WHERE user_id = 623430
+SELECT * FROM orders WHERE user_id = 3320791
+SELECT * FROM orders WHERE order_id = 900004263
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 374135
+SELECT * FROM orders WHERE user_id = 1986346
+SELECT * FROM orders WHERE user_id = 3080549
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE user_id = 2724911
+SELECT * FROM orders WHERE user_id IN (1264966, 3921039, 2142528, 1132803)
+SELECT * FROM orders WHERE user_id = 3605379
+SELECT * FROM orders WHERE user_id = 840333
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id IN (2217449, 3369495, 2321927, 1804284)
+SELECT * FROM orders WHERE user_id = 854818
+SELECT * FROM orders WHERE user_id = 3061674
+SELECT * FROM orders WHERE user_id = 2974362
+SELECT * FROM orders WHERE order_id = 900001885
+SELECT * FROM orders WHERE user_id IN (1548249, 1273467, 262912, 938519)
+SELECT * FROM orders WHERE user_id = 2718808
+SELECT * FROM orders WHERE user_id IN (2612812, 1086790, 58418, 1931844)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 41607
+SELECT * FROM orders WHERE user_id = 3886782
+SELECT * FROM orders WHERE user_id = 3922259
+SELECT * FROM orders WHERE user_id = 2458700
+SELECT * FROM orders WHERE user_id = 391688
+SELECT * FROM orders WHERE user_id = 3548147
+SELECT * FROM orders WHERE user_id = 1667863
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900016125
+SELECT * FROM orders WHERE user_id = 617043
+SELECT * FROM orders WHERE user_id = 2026370
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE user_id IN (2756954, 1746262, 1192020, 3508270)
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE user_id = 2912496
+SELECT * FROM orders WHERE user_id = 3017334
+SELECT * FROM orders WHERE user_id = 560362
+SELECT * FROM orders WHERE user_id = 439182
+SELECT * FROM orders WHERE user_id = 3869868
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (3803034, 1333350, 1658944, 3846708)
+SELECT * FROM orders WHERE user_id IN (2717966, 880391, 3239057, 1516244)
+SELECT * FROM orders WHERE user_id IN (458473, 3086901, 3895386, 3017334)
+SELECT * FROM orders WHERE user_id IN (1824565, 525108, 3910924, 772472)
+SELECT * FROM orders WHERE tenant_id = 'tenant-7351'
+SELECT * FROM orders WHERE user_id = 3174304
+SELECT * FROM orders WHERE user_id = 1349386
+SELECT * FROM orders WHERE order_id = 900017742
+SELECT * FROM orders WHERE user_id IN (992254, 3871856, 2903865, 1177407)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 1512136
+SELECT * FROM orders WHERE user_id = 1168169
+SELECT * FROM orders WHERE user_id = 2991335
+SELECT * FROM orders WHERE user_id = 1014202
+SELECT * FROM orders WHERE user_id = 566619
+SELECT * FROM orders WHERE order_id = 900010665
+SELECT * FROM orders WHERE order_id = 900013221
+SELECT * FROM orders WHERE user_id = 1006911
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1824064
+SELECT * FROM orders WHERE order_id = 900009588
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3884711
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id IN (3093959, 522314, 2427084, 959754)
+SELECT * FROM orders WHERE user_id = 458473
+SELECT * FROM orders WHERE user_id = 1054578
+SELECT * FROM orders WHERE user_id = 41607
+SELECT * FROM orders WHERE user_id = 2907216
+SELECT * FROM orders WHERE user_id = 1606846
+SELECT * FROM orders WHERE order_id = 900007622
+SELECT * FROM orders WHERE user_id = 3740253
+SELECT * FROM orders WHERE user_id = 3802883
+SELECT * FROM orders WHERE user_id = 2821986
+SELECT * FROM orders WHERE user_id IN (2429762, 2390269, 1334561, 324200)
+SELECT * FROM orders WHERE user_id = 2618220
+SELECT * FROM orders WHERE user_id = 1223991
+SELECT * FROM orders WHERE user_id IN (2410571, 3023523, 3401718, 3918000)
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE user_id = 3889097
+SELECT * FROM orders WHERE user_id = 2024862
+SELECT * FROM orders WHERE order_id = 900004680
+SELECT * FROM orders WHERE user_id = 2100849
+SELECT * FROM orders WHERE user_id = 168371
+SELECT * FROM orders WHERE user_id = 678636
+SELECT * FROM orders WHERE user_id = 1026128
+SELECT * FROM orders WHERE user_id IN (3712163, 2402640, 3285797, 1285623)
+SELECT * FROM orders WHERE user_id = 2006523
+SELECT * FROM orders WHERE user_id = 2925887
+SELECT * FROM orders WHERE user_id = 3657226
+SELECT * FROM orders WHERE user_id = 2113027
+SELECT * FROM orders WHERE user_id = 872657
+SELECT * FROM orders WHERE user_id = 950997
+SELECT * FROM orders WHERE user_id = 307896
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900011290
+SELECT * FROM orders WHERE user_id = 3350991
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE user_id = 2477806
+SELECT * FROM orders WHERE order_id = 900014781
+SELECT * FROM orders WHERE user_id IN (788452, 714364, 3844688, 554480)
+SELECT * FROM orders WHERE user_id IN (2244734, 2582507, 1643466, 2827690)
+SELECT * FROM orders WHERE user_id = 269641
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 2150437
+SELECT * FROM orders WHERE user_id = 3366218
+SELECT * FROM orders WHERE user_id = 3823047
+SELECT * FROM orders WHERE user_id = 296416
+SELECT * FROM orders WHERE user_id = 3432874
+SELECT * FROM orders WHERE user_id = 558013
+SELECT * FROM orders WHERE user_id = 1252347
+SELECT * FROM orders WHERE user_id IN (3940116, 834931, 395902, 1414133)
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 101119
+SELECT * FROM orders WHERE user_id = 2047005
+SELECT * FROM orders WHERE user_id = 1423902
+SELECT * FROM orders WHERE order_id = 900018004
+SELECT * FROM orders WHERE order_id = 900000551
+SELECT * FROM orders WHERE user_id = 1338848
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (2797847, 3182080, 3008337, 1938533)
+SELECT * FROM orders WHERE user_id = 570091
+SELECT * FROM orders WHERE order_id = 900009365
+SELECT * FROM orders WHERE user_id = 3676705
+SELECT * FROM orders WHERE user_id IN (1090198, 1245301, 3116366, 200589)
+SELECT * FROM orders WHERE user_id IN (2806886, 2178105, 1933873, 2656778)
+SELECT * FROM orders WHERE user_id = 3662009
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id IN (1846150, 3351206, 1348749, 3563445)
+SELECT * FROM orders WHERE user_id = 2872804
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900018550
+SELECT * FROM orders WHERE user_id = 3506321
+SELECT * FROM orders WHERE user_id IN (3870025, 635656, 3505434, 994432)
+SELECT * FROM orders WHERE user_id = 3514764
+SELECT * FROM orders WHERE user_id = 2240590
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2584661
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (83881, 1633578, 122950, 3510895)
+SELECT * FROM orders WHERE user_id = 2148136
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 403498
+SELECT * FROM orders WHERE user_id IN (3490571, 1696286, 3688434, 1615088)
+SELECT * FROM orders WHERE user_id = 3506321
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 1110334
+SELECT * FROM orders WHERE user_id = 1642125
+SELECT * FROM orders WHERE order_id = 900009239
+SELECT * FROM orders WHERE user_id = 271169
+SELECT * FROM orders WHERE order_id = 900008718
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (3904635, 2910055, 3612553, 2285453)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id IN (85337, 2176660, 2765042, 251732)
+SELECT * FROM orders WHERE user_id = 3024298
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3812473
+SELECT * FROM orders WHERE tenant_id = 'tenant-4249'
+SELECT * FROM orders WHERE user_id IN (3795397, 3797758, 3476895, 404368)
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 569934
+SELECT * FROM orders WHERE user_id = 1601457
+SELECT * FROM orders WHERE user_id = 3824605
+SELECT * FROM orders WHERE user_id IN (3836360, 1581670, 1237311, 3514764)
+SELECT * FROM orders WHERE user_id IN (1520770, 1987607, 1105182, 1153900)
+SELECT * FROM orders WHERE order_id = 900006938
+SELECT * FROM orders WHERE user_id IN (2858969, 388538, 87924, 1264201)
+SELECT * FROM orders WHERE user_id IN (1290845, 3065480, 301980, 3575673)
+SELECT * FROM orders WHERE user_id = 2910299
+SELECT * FROM orders WHERE user_id = 1513119
+SELECT * FROM orders WHERE user_id = 3965241
+SELECT * FROM orders WHERE user_id IN (137976, 478964, 3146248, 277440)
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 1671695
+SELECT * FROM orders WHERE user_id = 2627508
+SELECT * FROM orders WHERE order_id = 900005890
+SELECT * FROM orders WHERE user_id = 2462937
+SELECT * FROM orders WHERE user_id = 2072519
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 322879
+SELECT * FROM orders WHERE user_id = 92355
+SELECT * FROM orders WHERE user_id = 2280542
+SELECT * FROM orders WHERE user_id IN (3492323, 3379730, 47321, 2160554)
+SELECT * FROM orders WHERE user_id = 83509
+SELECT * FROM orders WHERE order_id = 900016829
+SELECT * FROM orders WHERE order_id = 900000211
+SELECT * FROM orders WHERE order_id = 900009974
+SELECT * FROM orders WHERE order_id = 900019233
+SELECT * FROM orders WHERE tenant_id = 'tenant-6667'
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id IN (616058, 120828, 250341, 1262625)
+SELECT * FROM orders WHERE user_id = 39715
+SELECT * FROM orders WHERE user_id IN (2569831, 2909373, 3629891, 531443)
+SELECT * FROM orders WHERE user_id = 2082001
+SELECT * FROM orders WHERE user_id IN (1145493, 3171439, 2986187, 1432575)
+SELECT * FROM orders WHERE user_id = 2996903
+SELECT * FROM orders WHERE user_id = 3008256
+SELECT * FROM orders WHERE order_id = 900018118
+SELECT * FROM orders WHERE user_id = 2318924
+SELECT * FROM orders WHERE user_id = 797006
+SELECT * FROM orders WHERE user_id = 1961290
+SELECT * FROM orders WHERE user_id = 3075485
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 2449827
+SELECT * FROM orders WHERE user_id IN (2134580, 2536280, 1706804, 841123)
+SELECT * FROM orders WHERE user_id IN (14610, 1084195, 2374678, 1740250)
+SELECT * FROM orders WHERE user_id = 74408
+SELECT * FROM orders WHERE order_id = 900014803
+SELECT * FROM orders WHERE user_id = 2453343
+SELECT * FROM orders WHERE user_id = 3458084
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2837482
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 558650
+SELECT * FROM orders WHERE user_id IN (2608238, 3896967, 2080758, 1202403)
+SELECT * FROM orders WHERE user_id = 1238306
+SELECT * FROM orders WHERE order_id = 900015931
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE user_id = 1496664
+SELECT * FROM orders WHERE user_id = 3689561
+SELECT * FROM orders WHERE user_id IN (2697760, 66175, 2564601, 2752422)
+SELECT * FROM orders WHERE user_id = 2846305
+SELECT * FROM orders WHERE user_id IN (250764, 1119961, 3888732, 3258387)
+SELECT * FROM orders WHERE user_id = 3175266
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id IN (2162323, 93117, 720373, 1383815)
+SELECT * FROM orders WHERE user_id = 2545308
+SELECT * FROM orders WHERE order_id = 900009398
+SELECT * FROM orders WHERE user_id = 517513
+SELECT * FROM orders WHERE tenant_id = 'tenant-9156'
+SELECT * FROM orders WHERE user_id = 2511068
+SELECT * FROM orders WHERE user_id = 1201893
+SELECT * FROM orders WHERE user_id IN (3237165, 3759374, 2736455, 44612)
+SELECT * FROM orders WHERE order_id = 900018012
+SELECT * FROM orders WHERE order_id = 900017024
+SELECT * FROM orders WHERE order_id = 900008847
+SELECT * FROM orders WHERE user_id = 836256
+SELECT * FROM orders WHERE order_id = 900012294
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900014113
+SELECT * FROM orders WHERE user_id = 27198
+SELECT * FROM orders WHERE tenant_id = 'tenant-2870'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1170883
+SELECT * FROM orders WHERE user_id = 3361660
+SELECT * FROM orders WHERE user_id = 1669508
+SELECT * FROM orders WHERE user_id IN (3250330, 1809739, 1684789, 3990440)
+SELECT * FROM orders WHERE user_id = 3116172
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 345952
+SELECT * FROM orders WHERE order_id = 900003400
+SELECT * FROM orders WHERE user_id IN (2840738, 93034, 129649, 3997028)
+SELECT * FROM orders WHERE user_id IN (2996903, 2537718, 533038, 3815243)
+SELECT * FROM orders WHERE user_id = 3750308
+SELECT * FROM orders WHERE user_id = 3822425
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900010322
+SELECT * FROM orders WHERE user_id = 806521
+SELECT * FROM orders WHERE user_id = 14567
+SELECT * FROM orders WHERE user_id = 3940871
+SELECT * FROM orders WHERE user_id = 1528924
+SELECT * FROM orders WHERE order_id = 900006797
+SELECT * FROM orders WHERE user_id IN (299096, 2003363, 3113398, 1415096)
+SELECT * FROM orders WHERE order_id = 900013454
+SELECT * FROM orders WHERE order_id = 900006592
+SELECT * FROM orders WHERE user_id = 3919239
+SELECT * FROM orders WHERE user_id = 671952
+SELECT * FROM orders WHERE user_id IN (1754378, 1302945, 1126384, 265066)
+SELECT * FROM orders WHERE user_id = 1118078
+SELECT * FROM orders WHERE user_id = 1951481
+SELECT * FROM orders WHERE user_id = 31626
+SELECT * FROM orders WHERE user_id = 1216536
+SELECT * FROM orders WHERE user_id IN (2922157, 9343, 1176508, 2747711)
+SELECT * FROM orders WHERE user_id = 824412
+SELECT * FROM orders WHERE user_id = 230837
+SELECT * FROM orders WHERE user_id = 3270497
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE user_id = 2181752
+SELECT * FROM orders WHERE user_id = 1448769
+SELECT * FROM orders WHERE user_id IN (2813712, 467139, 2440682, 324916)
+SELECT * FROM orders WHERE user_id = 3862206
+SELECT * FROM orders WHERE tenant_id = 'tenant-6765'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1071694
+SELECT * FROM orders WHERE user_id IN (3316688, 1577058, 3434661, 3283833)
+SELECT * FROM orders WHERE user_id = 2716241
+SELECT * FROM orders WHERE user_id = 3879487
+SELECT * FROM orders WHERE user_id = 372475
+SELECT * FROM orders WHERE order_id = 900017007
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE user_id = 2118222
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1717129
+SELECT * FROM orders WHERE user_id = 1856803
+SELECT * FROM orders WHERE user_id = 424643
+SELECT * FROM orders WHERE user_id IN (2879615, 794394, 1449399, 530461)
+SELECT * FROM orders WHERE user_id = 841171
+SELECT * FROM orders WHERE user_id = 212085
+SELECT * FROM orders WHERE user_id = 2821807
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id IN (1570414, 2119647, 2274447, 923857)
+SELECT * FROM orders WHERE user_id = 2281948
+SELECT * FROM orders WHERE order_id = 900015200
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 1993599
+SELECT * FROM orders WHERE user_id = 1997292
+SELECT * FROM orders WHERE user_id = 950278
+SELECT * FROM orders WHERE user_id = 671952
+SELECT * FROM orders WHERE order_id = 900014425
+SELECT * FROM orders WHERE user_id = 3256632
+SELECT * FROM orders WHERE user_id = 2086544
+SELECT * FROM orders WHERE user_id = 960638
+SELECT * FROM orders WHERE user_id = 1884360
+SELECT * FROM orders WHERE user_id = 2369181
+SELECT * FROM orders WHERE user_id = 1326479
+SELECT * FROM orders WHERE user_id = 210113
+SELECT * FROM orders WHERE user_id = 2140084
+SELECT * FROM orders WHERE user_id = 3681632
+SELECT * FROM orders WHERE order_id = 900002833
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 1744082
+SELECT * FROM orders WHERE user_id IN (601541, 2743541, 268961, 2860999)
+SELECT * FROM orders WHERE order_id = 900012688
+SELECT * FROM orders WHERE order_id = 900003296
+SELECT * FROM orders WHERE user_id = 25337
+SELECT * FROM orders WHERE user_id = 722971
+SELECT * FROM orders WHERE user_id IN (1512901, 243954, 3183956, 2291455)
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id IN (486701, 147062, 2876854, 1490503)
+SELECT * FROM orders WHERE user_id = 2729193
+SELECT * FROM orders WHERE user_id = 417070
+SELECT * FROM orders WHERE order_id = 900009910
+SELECT * FROM orders WHERE user_id IN (1291318, 825839, 350666, 11593)
+SELECT * FROM orders WHERE user_id = 780892
+SELECT * FROM orders WHERE user_id = 772472
+SELECT * FROM orders WHERE order_id = 900008012
+SELECT * FROM orders WHERE user_id = 3188015
+SELECT * FROM orders WHERE user_id = 3746255
+SELECT * FROM orders WHERE user_id = 486717
+SELECT * FROM orders WHERE user_id = 30424
+SELECT * FROM orders WHERE user_id = 2635099
+SELECT * FROM orders WHERE user_id = 2298040
+SELECT * FROM orders WHERE user_id = 3908974
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 558502
+SELECT * FROM orders WHERE user_id = 3503311
+SELECT * FROM orders WHERE order_id = 900002773
+SELECT * FROM orders WHERE user_id = 2104840
+SELECT * FROM orders WHERE user_id = 3274586
+SELECT * FROM orders WHERE user_id = 2635099
+SELECT * FROM orders WHERE user_id IN (3146163, 373420, 2688992, 2529033)
+SELECT * FROM orders WHERE user_id = 3265462
+SELECT * FROM orders WHERE user_id = 1927914
+SELECT * FROM orders WHERE user_id = 2266846
+SELECT * FROM orders WHERE user_id = 3219120
+SELECT * FROM orders WHERE order_id = 900007673
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 3817703
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE order_id = 900001001
+SELECT * FROM orders WHERE user_id = 1689098
+SELECT * FROM orders WHERE user_id = 3848949
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE user_id = 2657628
+SELECT * FROM orders WHERE user_id = 776955
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1224761
+SELECT * FROM orders WHERE order_id = 900015940
+SELECT * FROM orders WHERE user_id IN (2925283, 3124335, 1255990, 3553687)
+SELECT * FROM orders WHERE user_id = 2309660
+SELECT * FROM orders WHERE user_id = 3450611
+SELECT * FROM orders WHERE user_id = 637162
+SELECT * FROM orders WHERE user_id IN (350692, 1310151, 3382392, 1945605)
+SELECT * FROM orders WHERE user_id IN (775073, 535308, 1082362, 618653)
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (1615844, 1761108, 2005629, 703448)
+SELECT * FROM orders WHERE user_id = 1515399
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 610925
+SELECT * FROM orders WHERE user_id = 3441026
+SELECT * FROM orders WHERE user_id = 3643519
+SELECT * FROM orders WHERE user_id = 3823047
+SELECT * FROM orders WHERE user_id = 3676475
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 741840
+SELECT * FROM orders WHERE user_id = 461612
+SELECT * FROM orders WHERE user_id = 2834682
+SELECT * FROM orders WHERE order_id = 900013601
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 3575784
+SELECT * FROM orders WHERE user_id = 1181940
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3605462
+SELECT * FROM orders WHERE user_id IN (1249426, 731552, 3581987, 2784985)
+SELECT * FROM orders WHERE user_id = 2903865
+SELECT * FROM orders WHERE user_id = 1279602
+SELECT * FROM orders WHERE user_id = 674073
+SELECT * FROM orders WHERE user_id IN (408931, 3008337, 3656012, 1986909)
+SELECT * FROM orders WHERE tenant_id = 'tenant-3686'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1067609
+SELECT * FROM orders WHERE user_id IN (1935034, 1447806, 670183, 2078416)
+SELECT * FROM orders WHERE user_id = 1515419
+SELECT * FROM orders WHERE order_id = 900007853
+SELECT * FROM orders WHERE user_id = 3720115
+SELECT * FROM orders WHERE user_id = 1029892
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 2645574
+SELECT * FROM orders WHERE user_id = 199295
+SELECT * FROM orders WHERE user_id = 1685021
+SELECT * FROM orders WHERE user_id IN (3106327, 1609881, 2528437, 3744261)
+SELECT * FROM orders WHERE order_id = 900005602
+SELECT * FROM orders WHERE order_id = 900011467
+SELECT * FROM orders WHERE user_id = 3387355
+SELECT * FROM orders WHERE user_id = 3197001
+SELECT * FROM orders WHERE user_id = 1940634
+SELECT * FROM orders WHERE user_id IN (2771649, 836264, 3513301, 3768894)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2635763
+SELECT * FROM orders WHERE user_id = 1599949
+SELECT * FROM orders WHERE user_id = 1129207
+SELECT * FROM orders WHERE user_id = 470940
+SELECT * FROM orders WHERE user_id = 2880025
+SELECT * FROM orders WHERE user_id = 3793814
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2583087
+SELECT * FROM orders WHERE user_id = 2136678
+SELECT * FROM orders WHERE user_id IN (2157156, 3328723, 750983, 3956321)
+SELECT * FROM orders WHERE user_id = 1383090
+SELECT * FROM orders WHERE user_id = 191891
+SELECT * FROM orders WHERE user_id = 1721108
+SELECT * FROM orders WHERE user_id = 861919
+SELECT * FROM orders WHERE order_id = 900015321
+SELECT * FROM orders WHERE tenant_id = 'tenant-1262'
+SELECT * FROM orders WHERE user_id = 3294512
+SELECT * FROM orders WHERE order_id = 900001951
+SELECT * FROM orders WHERE order_id = 900003463
+SELECT * FROM orders WHERE user_id = 1157315
+SELECT * FROM orders WHERE user_id = 2131957
+SELECT * FROM orders WHERE user_id IN (1228559, 2588117, 2576499, 1265804)
+SELECT * FROM orders WHERE user_id = 1027849
+SELECT * FROM orders WHERE user_id = 2515771
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE tenant_id = 'tenant-7183'
+SELECT * FROM orders WHERE user_id = 1601854
+SELECT * FROM orders WHERE user_id = 2664390
+SELECT * FROM orders WHERE user_id = 386993
+SELECT * FROM orders WHERE order_id = 900000853
+SELECT * FROM orders WHERE user_id = 2735610
+SELECT * FROM orders WHERE user_id IN (2849977, 3458084, 2850337, 2977363)
+SELECT * FROM orders WHERE user_id IN (2890388, 1912248, 3889263, 895780)
+SELECT * FROM orders WHERE user_id = 469624
+SELECT * FROM orders WHERE user_id = 786478
+SELECT * FROM orders WHERE user_id = 2279027
+SELECT * FROM orders WHERE user_id IN (97506, 2730115, 437060, 927606)
+SELECT * FROM orders WHERE order_id = 900006755
+SELECT * FROM orders WHERE user_id IN (1117706, 2545817, 3701277, 1706928)
+SELECT * FROM orders WHERE user_id = 3608794
+SELECT * FROM orders WHERE user_id = 1420969
+SELECT * FROM orders WHERE user_id = 906557
+SELECT * FROM orders WHERE user_id = 605450
+SELECT * FROM orders WHERE order_id = 900007086
+SELECT * FROM orders WHERE user_id = 245635
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 790933
+SELECT * FROM orders WHERE order_id = 900010351
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 3231468
+SELECT * FROM orders WHERE order_id = 900014872
+SELECT * FROM orders WHERE user_id = 3698493
+SELECT * FROM orders WHERE user_id = 2023872
+SELECT * FROM orders WHERE order_id = 900001078
+SELECT * FROM orders WHERE user_id = 1550533
+SELECT * FROM orders WHERE user_id = 1409127
+SELECT * FROM orders WHERE user_id = 1721507
+SELECT * FROM orders WHERE user_id IN (2648406, 1963244, 272188, 2140690)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 257624
+SELECT * FROM orders WHERE user_id IN (697419, 1299003, 3352045, 3889757)
+SELECT * FROM orders WHERE order_id = 900017317
+SELECT * FROM orders WHERE user_id = 3874196
+SELECT * FROM orders WHERE user_id = 1728413
+SELECT * FROM orders WHERE user_id = 1766649
+SELECT * FROM orders WHERE user_id = 1467881
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 1233904
+SELECT * FROM orders WHERE user_id = 3170680
+SELECT * FROM orders WHERE user_id = 3577965
+SELECT * FROM orders WHERE user_id = 3646174
+SELECT * FROM orders WHERE user_id = 2816367
+SELECT * FROM orders WHERE user_id = 3364258
+SELECT * FROM orders WHERE user_id = 3047978
+SELECT * FROM orders WHERE user_id = 1319331
+SELECT * FROM orders WHERE user_id = 581521
+SELECT * FROM orders WHERE user_id IN (3175483, 1442101, 389435, 1627975)
+SELECT * FROM orders WHERE order_id = 900001919
+SELECT * FROM orders WHERE user_id IN (2818995, 972902, 87109, 2240933)
+SELECT * FROM orders WHERE user_id = 1257534
+SELECT * FROM orders WHERE user_id = 3771545
+SELECT * FROM orders WHERE user_id = 2121290
+SELECT * FROM orders WHERE user_id = 233975
+SELECT * FROM orders WHERE user_id = 419785
+SELECT * FROM orders WHERE user_id = 1189750
+SELECT * FROM orders WHERE user_id = 2036654
+SELECT * FROM orders WHERE user_id IN (3765678, 2466660, 1086787, 744201)
+SELECT * FROM orders WHERE user_id = 420393
+SELECT * FROM orders WHERE user_id = 1497717
+SELECT * FROM orders WHERE user_id = 2649809
+SELECT * FROM orders WHERE order_id = 900000092
+SELECT * FROM orders WHERE user_id = 1860264
+SELECT * FROM orders WHERE order_id = 900004408
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 788478
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE order_id = 900012407
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 1710234
+SELECT * FROM orders WHERE order_id = 900008451
+SELECT * FROM orders WHERE user_id = 3692656
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 1491515
+SELECT * FROM orders WHERE user_id = 673296
+SELECT * FROM orders WHERE user_id = 1543782
+SELECT * FROM orders WHERE user_id = 703931
+SELECT * FROM orders WHERE user_id IN (2313100, 3313398, 2429089, 965446)
+SELECT * FROM orders WHERE user_id = 1314850
+SELECT * FROM orders WHERE user_id = 1121092
+SELECT * FROM orders WHERE user_id = 1469534
+SELECT * FROM orders WHERE order_id = 900017016
+SELECT * FROM orders WHERE user_id = 1902449
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 3764127
+SELECT * FROM orders WHERE tenant_id = 'tenant-5843'
+SELECT * FROM orders WHERE user_id = 2447518
+SELECT * FROM orders WHERE user_id = 2087269
+SELECT * FROM orders WHERE user_id = 3322935
+SELECT * FROM orders WHERE user_id = 2513315
+SELECT * FROM orders WHERE user_id = 285210
+SELECT * FROM orders WHERE user_id IN (3851371, 1489390, 1393125, 2844879)
+SELECT * FROM orders WHERE order_id = 900008205
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 472062
+SELECT * FROM orders WHERE user_id IN (3514764, 408372, 3386504, 778355)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE order_id = 900005237
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1889041
+SELECT * FROM orders WHERE user_id = 3501029
+SELECT * FROM orders WHERE user_id = 112914
+SELECT * FROM orders WHERE order_id = 900015509
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (334118, 3376760, 3205997, 872448)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1264966
+SELECT * FROM orders WHERE user_id = 877116
+SELECT * FROM orders WHERE user_id = 3314871
+SELECT * FROM orders WHERE user_id = 3764247
+SELECT * FROM orders WHERE user_id = 3984413
+SELECT * FROM orders WHERE user_id IN (3195922, 3452400, 1181357, 3991950)
+SELECT * FROM orders WHERE user_id IN (2654686, 3368083, 1898508, 3967942)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2472571
+SELECT * FROM orders WHERE user_id = 1121365
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 1773132
+SELECT * FROM orders WHERE user_id IN (684247, 1279602, 3394031, 1092765)
+SELECT * FROM orders WHERE user_id = 305422
+SELECT * FROM orders WHERE user_id = 708583
+SELECT * FROM orders WHERE user_id = 2259707
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3114400
+SELECT * FROM orders WHERE user_id = 30496
+SELECT * FROM orders WHERE order_id = 900004399
+SELECT * FROM orders WHERE user_id = 1988028
+SELECT * FROM orders WHERE user_id = 1502708
+SELECT * FROM orders WHERE user_id = 2720017
+SELECT * FROM orders WHERE order_id = 900011306
+SELECT * FROM orders WHERE order_id = 900009498
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 3837374
+SELECT * FROM orders WHERE order_id = 900009845
+SELECT * FROM orders WHERE user_id IN (2002238, 3586150, 3598894, 1236067)
+SELECT * FROM orders WHERE order_id = 900019034
+SELECT * FROM orders WHERE user_id = 3687953
+SELECT * FROM orders WHERE order_id = 900016481
+SELECT * FROM orders WHERE user_id = 1759422
+SELECT * FROM orders WHERE user_id = 1735918
+SELECT * FROM orders WHERE order_id = 900014370
+SELECT * FROM orders WHERE user_id = 907392
+SELECT * FROM orders WHERE user_id = 660225
+SELECT * FROM orders WHERE user_id IN (2162719, 1082726, 2289449, 1004206)
+SELECT * FROM orders WHERE order_id = 900001851
+SELECT * FROM orders WHERE user_id = 1940465
+SELECT * FROM orders WHERE user_id = 2491990
+SELECT * FROM orders WHERE user_id = 888956
+SELECT * FROM orders WHERE user_id = 2485737
+SELECT * FROM orders WHERE order_id = 900003422
+SELECT * FROM orders WHERE user_id = 930319
+SELECT * FROM orders WHERE user_id = 1472541
+SELECT * FROM orders WHERE user_id IN (2180530, 565576, 1755128, 3971726)
+SELECT * FROM orders WHERE order_id = 900000159
+SELECT * FROM orders WHERE tenant_id = 'tenant-1515'
+SELECT * FROM orders WHERE user_id = 1116763
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 1176240
+SELECT * FROM orders WHERE user_id IN (2751, 3840001, 1486722, 3182538)
+SELECT * FROM orders WHERE user_id = 2159177
+SELECT * FROM orders WHERE user_id = 3376067
+SELECT * FROM orders WHERE user_id = 2838978
+SELECT * FROM orders WHERE user_id = 1504679
+SELECT * FROM orders WHERE user_id = 2966255
+SELECT * FROM orders WHERE user_id = 2493923
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 692436
+SELECT * FROM orders WHERE user_id = 2099037
+SELECT * FROM orders WHERE user_id = 2318446
+SELECT * FROM orders WHERE user_id = 2166490
+SELECT * FROM orders WHERE user_id = 2654686
+SELECT * FROM orders WHERE user_id = 1951140
+SELECT * FROM orders WHERE user_id = 3958542
+SELECT * FROM orders WHERE user_id IN (2179660, 193114, 1350413, 1762100)
+SELECT * FROM orders WHERE order_id = 900004140
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 2146834
+SELECT * FROM orders WHERE user_id = 1945904
+SELECT * FROM orders WHERE user_id = 3158269
+SELECT * FROM orders WHERE user_id = 2689997
+SELECT * FROM orders WHERE user_id = 3269111
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2543013
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (3992623, 2761258, 2514675, 3771545)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3972835
+SELECT * FROM orders WHERE user_id = 2326394
+SELECT * FROM orders WHERE user_id IN (1609244, 954186, 3323311, 555829)
+SELECT * FROM orders WHERE order_id = 900019592
+SELECT * FROM orders WHERE order_id = 900015790
+SELECT * FROM orders WHERE user_id IN (644484, 3084651, 1819767, 3380157)
+SELECT * FROM orders WHERE user_id = 1485574
+SELECT * FROM orders WHERE user_id = 3949590
+SELECT * FROM orders WHERE user_id = 1873421
+SELECT * FROM orders WHERE user_id = 690499
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 3503213
+SELECT * FROM orders WHERE user_id = 3446964
+SELECT * FROM orders WHERE user_id = 96127
+SELECT * FROM orders WHERE order_id = 900011312
+SELECT * FROM orders WHERE user_id = 603546
+SELECT * FROM orders WHERE user_id = 3971381
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3278450
+SELECT * FROM orders WHERE user_id = 3261626
+SELECT * FROM orders WHERE user_id = 3626879
+SELECT * FROM orders WHERE user_id = 2974362
+SELECT * FROM orders WHERE user_id = 1348220
+SELECT * FROM orders WHERE user_id = 3389671
+SELECT * FROM orders WHERE user_id = 3186503
+SELECT * FROM orders WHERE user_id = 1541722
+SELECT * FROM orders WHERE user_id IN (442461, 3496017, 2576339, 1787139)
+SELECT * FROM orders WHERE user_id = 233602
+SELECT * FROM orders WHERE user_id = 1360758
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 619853
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 576941
+SELECT * FROM orders WHERE user_id = 691246
+SELECT * FROM orders WHERE user_id = 733325
+SELECT * FROM orders WHERE order_id = 900009459
+SELECT * FROM orders WHERE user_id = 3466439
+SELECT * FROM orders WHERE user_id = 2139117
+SELECT * FROM orders WHERE user_id = 3387374
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 975114
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 354645
+SELECT * FROM orders WHERE order_id = 900018003
+SELECT * FROM orders WHERE order_id = 900004175
+SELECT * FROM orders WHERE user_id = 1191675
+SELECT * FROM orders WHERE user_id = 2816075
+SELECT * FROM orders WHERE user_id = 3894274
+SELECT * FROM orders WHERE user_id = 2478571
+SELECT * FROM orders WHERE user_id = 3400691
+SELECT * FROM orders WHERE user_id IN (1068653, 2592366, 3750308, 3449520)
+SELECT * FROM orders WHERE user_id = 3259960
+SELECT * FROM orders WHERE user_id = 1155742
+SELECT * FROM orders WHERE user_id IN (544083, 825388, 2407946, 3410825)
+SELECT * FROM orders WHERE order_id = 900018381
+SELECT * FROM orders WHERE user_id = 2169434
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 2945533
+SELECT * FROM orders WHERE user_id = 2075731
+SELECT * FROM orders WHERE user_id = 2918054
+SELECT * FROM orders WHERE user_id = 1377051
+SELECT * FROM orders WHERE user_id = 2150761
+SELECT * FROM orders WHERE user_id = 3969062
+SELECT * FROM orders WHERE order_id = 900005735
+SELECT * FROM orders WHERE user_id = 749308
+SELECT * FROM orders WHERE user_id = 2907267
+SELECT * FROM orders WHERE user_id = 1775192
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE order_id = 900002802
+SELECT * FROM orders WHERE user_id IN (324200, 1340161, 1292012, 134502)
+SELECT * FROM orders WHERE order_id = 900010719
+SELECT * FROM orders WHERE user_id = 1704196
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE tenant_id = 'tenant-8054'
+SELECT * FROM orders WHERE user_id = 2557495
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id IN (1374517, 53870, 3362879, 2673762)
+SELECT * FROM orders WHERE user_id = 2886835
+SELECT * FROM orders WHERE user_id = 1523306
+SELECT * FROM orders WHERE user_id = 3648883
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900007399
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 1487959
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 3756040
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2602081
+SELECT * FROM orders WHERE user_id = 1492398
+SELECT * FROM orders WHERE user_id = 168920
+SELECT * FROM orders WHERE user_id = 2757646
+SELECT * FROM orders WHERE order_id = 900003723
+SELECT * FROM orders WHERE user_id = 3488297
+SELECT * FROM orders WHERE user_id = 2338674
+SELECT * FROM orders WHERE user_id = 150715
+SELECT * FROM orders WHERE user_id = 1592902
+SELECT * FROM orders WHERE user_id IN (2477827, 513431, 2814888, 2478905)
+SELECT * FROM orders WHERE user_id = 3505434
+SELECT * FROM orders WHERE order_id = 900002152
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900000181
+SELECT * FROM orders WHERE user_id IN (1227975, 1181940, 3052735, 2982902)
+SELECT * FROM orders WHERE order_id = 900017797
+SELECT * FROM orders WHERE user_id = 2899863
+SELECT * FROM orders WHERE user_id IN (501855, 532178, 1914854, 3362270)
+SELECT * FROM orders WHERE tenant_id = 'tenant-1133'
+SELECT * FROM orders WHERE user_id = 1476550
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE user_id = 2754784
+SELECT * FROM orders WHERE user_id IN (941766, 123548, 1027972, 2002442)
+SELECT * FROM orders WHERE user_id = 2583874
+SELECT * FROM orders WHERE user_id = 3354685
+SELECT * FROM orders WHERE user_id = 237155
+SELECT * FROM orders WHERE user_id = 1756588
+SELECT * FROM orders WHERE user_id = 3175089
+SELECT * FROM orders WHERE order_id = 900019043
+SELECT * FROM orders WHERE user_id = 2557617
+SELECT * FROM orders WHERE order_id = 900008989
+SELECT * FROM orders WHERE user_id = 701428
+SELECT * FROM orders WHERE user_id = 3941578
+SELECT * FROM orders WHERE user_id = 3746976
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2969211
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 3825900
+SELECT * FROM orders WHERE user_id = 1724335
+SELECT * FROM orders WHERE user_id = 817740
+SELECT * FROM orders WHERE user_id = 1030430
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1673344
+SELECT * FROM orders WHERE user_id = 427284
+SELECT * FROM orders WHERE user_id = 60643
+SELECT * FROM orders WHERE user_id = 107360
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1095517
+SELECT * FROM orders WHERE user_id = 885882
+SELECT * FROM orders WHERE order_id = 900008162
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 693629
+SELECT * FROM orders WHERE user_id = 2288168
+SELECT * FROM orders WHERE user_id IN (3514764, 2597936, 2628729, 1381143)
+SELECT * FROM orders WHERE user_id = 2121008
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 269771
+SELECT * FROM orders WHERE user_id IN (1570527, 2886594, 2108353, 276921)
+SELECT * FROM orders WHERE user_id IN (649180, 862760, 965394, 451123)
+SELECT * FROM orders WHERE user_id = 3367465
+SELECT * FROM orders WHERE user_id = 1656982
+SELECT * FROM orders WHERE user_id = 1907095
+SELECT * FROM orders WHERE user_id = 2209104
+SELECT * FROM orders WHERE user_id = 3912627
+SELECT * FROM orders WHERE order_id = 900007969
+SELECT * FROM orders WHERE user_id = 468503
+SELECT * FROM orders WHERE user_id = 1800039
+SELECT * FROM orders WHERE user_id = 2336146
+SELECT * FROM orders WHERE user_id = 120523
+SELECT * FROM orders WHERE user_id = 1541426
+SELECT * FROM orders WHERE user_id = 288358
+SELECT * FROM orders WHERE order_id = 900018365
+SELECT * FROM orders WHERE user_id IN (435271, 3093944, 1297159, 346633)
+SELECT * FROM orders WHERE user_id = 481283
+SELECT * FROM orders WHERE user_id = 422858
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900003545
+SELECT * FROM orders WHERE order_id = 900003972
+SELECT * FROM orders WHERE user_id = 3587903
+SELECT * FROM orders WHERE user_id = 434630
+SELECT * FROM orders WHERE user_id = 1403152
+SELECT * FROM orders WHERE user_id IN (1372535, 654815, 3178780, 1565014)
+SELECT * FROM orders WHERE user_id IN (3372740, 2027701, 3031119, 3384982)
+SELECT * FROM orders WHERE user_id = 3295398
+SELECT * FROM orders WHERE user_id = 1372535
+SELECT * FROM orders WHERE user_id = 3657595
+SELECT * FROM orders WHERE user_id = 2117989
+SELECT * FROM orders WHERE user_id = 3001907
+SELECT * FROM orders WHERE order_id = 900016022
+SELECT * FROM orders WHERE user_id = 3648126
+SELECT * FROM orders WHERE user_id = 3782120
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 1910377
+SELECT * FROM orders WHERE order_id = 900005900
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 580905
+SELECT * FROM orders WHERE user_id = 3095928
+SELECT * FROM orders WHERE user_id = 1292055
+SELECT * FROM orders WHERE user_id = 819676
+SELECT * FROM orders WHERE user_id IN (3605070, 861209, 1960562, 2441060)
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 659565
+SELECT * FROM orders WHERE order_id = 900018814
+SELECT * FROM orders WHERE order_id = 900017803
+SELECT * FROM orders WHERE order_id = 900009363
+SELECT * FROM orders WHERE order_id = 900014327
+SELECT * FROM orders WHERE tenant_id = 'tenant-9567'
+SELECT * FROM orders WHERE user_id = 3653053
+SELECT * FROM orders WHERE user_id = 3689561
+SELECT * FROM orders WHERE user_id = 1256204
+SELECT * FROM orders WHERE user_id = 19117
+SELECT * FROM orders WHERE user_id = 1340857
+SELECT * FROM orders WHERE user_id = 2901800
+SELECT * FROM orders WHERE user_id = 3881856
+SELECT * FROM orders WHERE user_id = 2485560
+SELECT * FROM orders WHERE user_id = 2763276
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 472937
+SELECT * FROM orders WHERE user_id = 82174
+SELECT * FROM orders WHERE order_id = 900012014
+SELECT * FROM orders WHERE user_id = 2539530
+SELECT * FROM orders WHERE user_id = 469126
+SELECT * FROM orders WHERE user_id IN (1084258, 1348749, 1244633, 259350)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2435525
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 3725212
+SELECT * FROM orders WHERE user_id = 3508792
+SELECT * FROM orders WHERE tenant_id = 'tenant-6855'
+SELECT * FROM orders WHERE user_id = 1458331
+SELECT * FROM orders WHERE user_id = 1997292
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2779414
+SELECT * FROM orders WHERE user_id = 2047635
+SELECT * FROM orders WHERE user_id = 2544107
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE tenant_id = 'tenant-9004'
+SELECT * FROM orders WHERE order_id = 900016773
+SELECT * FROM orders WHERE user_id = 3590276
+SELECT * FROM orders WHERE tenant_id = 'tenant-5649'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2593942
+SELECT * FROM orders WHERE user_id = 2679819
+SELECT * FROM orders WHERE user_id = 442971
+SELECT * FROM orders WHERE user_id = 261092
+SELECT * FROM orders WHERE user_id = 2570358
+SELECT * FROM orders WHERE user_id IN (1301316, 3895575, 3602854, 669856)
+SELECT * FROM orders WHERE user_id = 1212871
+SELECT * FROM orders WHERE user_id = 99012
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900018095
+SELECT * FROM orders WHERE user_id IN (1027451, 2044945, 2462804, 1011350)
+SELECT * FROM orders WHERE user_id = 2668324
+SELECT * FROM orders WHERE user_id IN (1486590, 532029, 1469964, 2892722)
+SELECT * FROM orders WHERE user_id = 2182193
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3334208
+SELECT * FROM orders WHERE user_id = 76387
+SELECT * FROM orders WHERE user_id = 3248302
+SELECT * FROM orders WHERE user_id = 3441206
+SELECT * FROM orders WHERE user_id IN (285293, 3281819, 2011060, 382859)
+SELECT * FROM orders WHERE user_id = 1834152
+SELECT * FROM orders WHERE user_id = 3165956
+SELECT * FROM orders WHERE user_id = 2295555
+SELECT * FROM orders WHERE user_id = 936273
+SELECT * FROM orders WHERE user_id = 1225933
+SELECT * FROM orders WHERE user_id = 2318159
+SELECT * FROM orders WHERE user_id IN (958032, 342495, 1949560, 676486)
+SELECT * FROM orders WHERE tenant_id = 'tenant-6635'
+SELECT * FROM orders WHERE user_id = 3344617
+SELECT * FROM orders WHERE user_id = 1067393
+SELECT * FROM orders WHERE user_id = 2510898
+SELECT * FROM orders WHERE order_id = 900005754
+SELECT * FROM orders WHERE user_id IN (1531381, 3088187, 1885872, 3248828)
+SELECT * FROM orders WHERE order_id = 900001821
+SELECT * FROM orders WHERE user_id = 882139
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id IN (2267309, 115375, 3497995, 861505)
+SELECT * FROM orders WHERE user_id IN (3305899, 2407946, 868137, 1173325)
+SELECT * FROM orders WHERE user_id = 649251
+SELECT * FROM orders WHERE user_id IN (3032401, 145246, 1029413, 1090171)
+SELECT * FROM orders WHERE user_id = 1097751
+SELECT * FROM orders WHERE user_id = 567083
+SELECT * FROM orders WHERE user_id IN (3481294, 729452, 204791, 1669060)
+SELECT * FROM orders WHERE order_id = 900007834
+SELECT * FROM orders WHERE user_id = 2226313
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2728994
+SELECT * FROM orders WHERE user_id = 692479
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 770777
+SELECT * FROM orders WHERE user_id = 1366452
+SELECT * FROM orders WHERE user_id IN (712080, 3696724, 3083865, 690687)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900000706
+SELECT * FROM orders WHERE user_id = 326398
+SELECT * FROM orders WHERE user_id = 557438
+SELECT * FROM orders WHERE user_id = 2350747
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1841
+SELECT * FROM orders WHERE user_id = 3136223
+SELECT * FROM orders WHERE order_id = 900018080
+SELECT * FROM orders WHERE user_id IN (3524169, 3516971, 3466972, 2674164)
+SELECT * FROM orders WHERE user_id = 3784119
+SELECT * FROM orders WHERE user_id = 1431889
+SELECT * FROM orders WHERE order_id = 900000955
+SELECT * FROM orders WHERE user_id = 844517
+SELECT * FROM orders WHERE user_id = 2748941
+SELECT * FROM orders WHERE user_id = 2188509
+SELECT * FROM orders WHERE user_id = 1013982
+SELECT * FROM orders WHERE user_id = 2129250
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2526660
+SELECT * FROM orders WHERE user_id = 1485017
+SELECT * FROM orders WHERE user_id IN (2791005, 3760570, 3977121, 2062047)
+SELECT * FROM orders WHERE user_id = 2671480
+SELECT * FROM orders WHERE user_id = 566619
+SELECT * FROM orders WHERE order_id = 900004428
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3583744
+SELECT * FROM orders WHERE order_id = 900018118
+SELECT * FROM orders WHERE order_id = 900005879
+SELECT * FROM orders WHERE user_id IN (3705855, 1048225, 2614497, 2383243)
+SELECT * FROM orders WHERE user_id = 478999
+SELECT * FROM orders WHERE user_id = 549768
+SELECT * FROM orders WHERE user_id = 297757
+SELECT * FROM orders WHERE user_id = 1486209
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900011695
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id IN (2503286, 147062, 1080033, 1671045)
+SELECT * FROM orders WHERE user_id = 3005420
+SELECT * FROM orders WHERE user_id = 2970088
+SELECT * FROM orders WHERE user_id IN (3385537, 2568225, 1115747, 1013982)
+SELECT * FROM orders WHERE user_id IN (2299792, 2369421, 2280542, 3004718)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 775362
+SELECT * FROM orders WHERE user_id = 1720869
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2101569
+SELECT * FROM orders WHERE order_id = 900001011
+SELECT * FROM orders WHERE user_id = 539113
+SELECT * FROM orders WHERE user_id = 116801
+SELECT * FROM orders WHERE user_id = 173872
+SELECT * FROM orders WHERE order_id = 900015923
+SELECT * FROM orders WHERE user_id = 258788
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id IN (710239, 3506626, 2184598, 3522299)
+SELECT * FROM orders WHERE user_id = 87924
+SELECT * FROM orders WHERE order_id = 900011568
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1757283
+SELECT * FROM orders WHERE user_id = 397011
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 1548618
+SELECT * FROM orders WHERE user_id = 2192691
+SELECT * FROM orders WHERE user_id = 1029929
+SELECT * FROM orders WHERE user_id = 3058622
+SELECT * FROM orders WHERE user_id = 1739830
+SELECT * FROM orders WHERE order_id = 900002163
+SELECT * FROM orders WHERE user_id = 305925
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2074410
+SELECT * FROM orders WHERE user_id = 3720767
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 2737073
+SELECT * FROM orders WHERE user_id IN (3481521, 2739071, 1327334, 2353036)
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 3944251
+SELECT * FROM orders WHERE user_id = 752237
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2135197
+SELECT * FROM orders WHERE order_id = 900006684
+SELECT * FROM orders WHERE order_id = 900001280
+SELECT * FROM orders WHERE user_id = 2697911
+SELECT * FROM orders WHERE user_id = 3327541
+SELECT * FROM orders WHERE user_id = 3500544
+SELECT * FROM orders WHERE user_id = 2854425
+SELECT * FROM orders WHERE user_id = 3321021
+SELECT * FROM orders WHERE order_id = 900004532
+SELECT * FROM orders WHERE tenant_id = 'tenant-7609'
+SELECT * FROM orders WHERE user_id IN (745203, 1589894, 1452467, 1330687)
+SELECT * FROM orders WHERE user_id = 540366
+SELECT * FROM orders WHERE order_id = 900000881
+SELECT * FROM orders WHERE user_id = 1188281
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1207447
+SELECT * FROM orders WHERE user_id IN (1507600, 2632907, 2053558, 68780)
+SELECT * FROM orders WHERE tenant_id = 'tenant-8404'
+SELECT * FROM orders WHERE user_id = 3786324
+SELECT * FROM orders WHERE user_id = 83128
+SELECT * FROM orders WHERE user_id = 2890628
+SELECT * FROM orders WHERE user_id = 3370465
+SELECT * FROM orders WHERE user_id = 3267595
+SELECT * FROM orders WHERE user_id = 694079
+SELECT * FROM orders WHERE user_id = 2471128
+SELECT * FROM orders WHERE user_id = 1925981
+SELECT * FROM orders WHERE user_id IN (1303549, 2420039, 3997091, 2971249)
+SELECT * FROM orders WHERE order_id = 900010354
+SELECT * FROM orders WHERE user_id = 1145737
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900008634
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1504679
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900007020
+SELECT * FROM orders WHERE user_id = 2867690
+SELECT * FROM orders WHERE user_id = 3807520
+SELECT * FROM orders WHERE user_id = 3099334
+SELECT * FROM orders WHERE user_id = 578519
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 3268572
+SELECT * FROM orders WHERE user_id = 1389346
+SELECT * FROM orders WHERE user_id = 2453529
+SELECT * FROM orders WHERE user_id = 1905462
+SELECT * FROM orders WHERE order_id = 900002032
+SELECT * FROM orders WHERE user_id = 220466
+SELECT * FROM orders WHERE user_id IN (434630, 222378, 2134546, 3172504)
+SELECT * FROM orders WHERE user_id = 1762381
+SELECT * FROM orders WHERE user_id = 2907144
+SELECT * FROM orders WHERE user_id IN (507123, 2691575, 1027972, 1418147)
+SELECT * FROM orders WHERE user_id = 2505655
+SELECT * FROM orders WHERE user_id = 3559058
+SELECT * FROM orders WHERE user_id = 2254523
+SELECT * FROM orders WHERE order_id = 900009889
+SELECT * FROM orders WHERE order_id = 900000861
+SELECT * FROM orders WHERE user_id = 1681426
+SELECT * FROM orders WHERE user_id = 3316146
+SELECT * FROM orders WHERE user_id = 3326262
+SELECT * FROM orders WHERE user_id = 2681682
+SELECT * FROM orders WHERE user_id = 647621
+SELECT * FROM orders WHERE user_id = 3487781
+SELECT * FROM orders WHERE order_id = 900006451
+SELECT * FROM orders WHERE user_id IN (2733747, 757319, 1171318, 1794721)
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 94445
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 1867715
+SELECT * FROM orders WHERE user_id = 3864086
+SELECT * FROM orders WHERE order_id = 900004103
+SELECT * FROM orders WHERE user_id = 3107316
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE order_id = 900002731
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 1593471
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 181588
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 60575
+SELECT * FROM orders WHERE user_id IN (3178915, 3556454, 1346329, 3126415)
+SELECT * FROM orders WHERE user_id = 2676914
+SELECT * FROM orders WHERE user_id = 3291402
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2410332
+SELECT * FROM orders WHERE user_id = 2696781
+SELECT * FROM orders WHERE order_id = 900010650
+SELECT * FROM orders WHERE user_id IN (2015250, 3485723, 1489381, 316140)
+SELECT * FROM orders WHERE user_id = 733965
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 753221
+SELECT * FROM orders WHERE order_id = 900012715
+SELECT * FROM orders WHERE order_id = 900004150
+SELECT * FROM orders WHERE tenant_id = 'cyberdyne'
+SELECT * FROM orders WHERE user_id = 2338565
+SELECT * FROM orders WHERE order_id = 900015409
+SELECT * FROM orders WHERE order_id = 900000177
+SELECT * FROM orders WHERE user_id IN (1658508, 3041820, 3574422, 449358)
+SELECT * FROM orders WHERE user_id = 3229384
+SELECT * FROM orders WHERE user_id = 199668
+SELECT * FROM orders WHERE user_id = 1258743
+SELECT * FROM orders WHERE user_id = 2730465
+SELECT * FROM orders WHERE user_id IN (2019447, 567083, 1195759, 3493104)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900008727
+SELECT * FROM orders WHERE order_id = 900007043
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE user_id = 3370350
+SELECT * FROM orders WHERE user_id IN (1025488, 1099563, 3502293, 1476550)
+SELECT * FROM orders WHERE user_id = 1454357
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id IN (384398, 3217188, 2173853, 1670183)
+SELECT * FROM orders WHERE user_id = 3799439
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 2744992
+SELECT * FROM orders WHERE user_id = 2079135
+SELECT * FROM orders WHERE order_id = 900011241
+SELECT * FROM orders WHERE order_id = 900003306
+SELECT * FROM orders WHERE user_id = 3680385
+SELECT * FROM orders WHERE order_id = 900004408
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 1442446
+SELECT * FROM orders WHERE order_id = 900017932
+SELECT * FROM orders WHERE user_id = 3472641
+SELECT * FROM orders WHERE user_id = 1902622
+SELECT * FROM orders WHERE user_id IN (972621, 993537, 899760, 176266)
+SELECT * FROM orders WHERE user_id IN (171918, 3476470, 3514873, 2902453)
+SELECT * FROM orders WHERE order_id = 900006875
+SELECT * FROM orders WHERE order_id = 900017815
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2817191
+SELECT * FROM orders WHERE user_id = 2011289
+SELECT * FROM orders WHERE user_id IN (2594474, 3179034, 44016, 1128534)
+SELECT * FROM orders WHERE user_id = 779106
+SELECT * FROM orders WHERE order_id = 900009331
+SELECT * FROM orders WHERE order_id = 900002645
+SELECT * FROM orders WHERE order_id = 900000099
+SELECT * FROM orders WHERE order_id = 900001158
+SELECT * FROM orders WHERE user_id = 2998649
+SELECT * FROM orders WHERE order_id = 900017865
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1256824
+SELECT * FROM orders WHERE order_id = 900004717
+SELECT * FROM orders WHERE user_id = 3882389
+SELECT * FROM orders WHERE user_id IN (1527614, 1360382, 2021605, 1813434)
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 3001273
+SELECT * FROM orders WHERE user_id = 1711240
+SELECT * FROM orders WHERE user_id = 181373
+SELECT * FROM orders WHERE order_id = 900014612
+SELECT * FROM orders WHERE user_id = 450823
+SELECT * FROM orders WHERE user_id = 175138
+SELECT * FROM orders WHERE user_id IN (2110536, 3280152, 2660449, 1207837)
+SELECT * FROM orders WHERE order_id = 900014190
+SELECT * FROM orders WHERE user_id = 2432448
+SELECT * FROM orders WHERE user_id = 3535555
+SELECT * FROM orders WHERE user_id = 3110712
+SELECT * FROM orders WHERE user_id = 1169730
+SELECT * FROM orders WHERE user_id = 251745
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 1255433
+SELECT * FROM orders WHERE user_id = 868006
+SELECT * FROM orders WHERE user_id = 396930
+SELECT * FROM orders WHERE user_id = 259431
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE order_id = 900012308
+SELECT * FROM orders WHERE user_id = 3360627
+SELECT * FROM orders WHERE order_id = 900019542
+SELECT * FROM orders WHERE user_id IN (844805, 3905829, 3863266, 1212871)
+SELECT * FROM orders WHERE user_id = 19967
+SELECT * FROM orders WHERE user_id = 3666598
+SELECT * FROM orders WHERE user_id = 3500949
+SELECT * FROM orders WHERE user_id IN (2484977, 3631992, 1409870, 2517451)
+SELECT * FROM orders WHERE user_id = 2932162
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1293399
+SELECT * FROM orders WHERE user_id = 3482173
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2627145
+SELECT * FROM orders WHERE user_id = 1333850
+SELECT * FROM orders WHERE order_id = 900002486
+SELECT * FROM orders WHERE user_id IN (3441805, 1616351, 2882334, 1822907)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3253442
+SELECT * FROM orders WHERE user_id IN (1541198, 3799810, 3553738, 1079019)
+SELECT * FROM orders WHERE user_id = 1827258
+SELECT * FROM orders WHERE user_id = 1207771
+SELECT * FROM orders WHERE user_id = 1756642
+SELECT * FROM orders WHERE user_id = 3629085
+SELECT * FROM orders WHERE user_id IN (2574862, 3167622, 3487733, 15631)
+SELECT * FROM orders WHERE order_id = 900019458
+SELECT * FROM orders WHERE user_id IN (2838418, 3895575, 2198629, 1915469)
+SELECT * FROM orders WHERE order_id = 900019235
+SELECT * FROM orders WHERE user_id = 3999354
+SELECT * FROM orders WHERE user_id = 249388
+SELECT * FROM orders WHERE tenant_id = 'tenant-7102'
+SELECT * FROM orders WHERE user_id = 670419
+SELECT * FROM orders WHERE user_id = 330718
+SELECT * FROM orders WHERE user_id = 286862
+SELECT * FROM orders WHERE user_id = 774129
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900010224
+SELECT * FROM orders WHERE user_id = 911623
+SELECT * FROM orders WHERE user_id = 3384982
+SELECT * FROM orders WHERE order_id = 900004674
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 3195639
+SELECT * FROM orders WHERE user_id = 1248933
+SELECT * FROM orders WHERE user_id = 3542086
+SELECT * FROM orders WHERE user_id IN (1071203, 2301778, 994729, 1192904)
+SELECT * FROM orders WHERE user_id = 367001
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE order_id = 900015983
+SELECT * FROM orders WHERE user_id = 2911993
+SELECT * FROM orders WHERE user_id = 1547716
+SELECT * FROM orders WHERE user_id = 2362088
+SELECT * FROM orders WHERE user_id = 3122962
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3061661
+SELECT * FROM orders WHERE tenant_id = 'tenant-9586'
+SELECT * FROM orders WHERE order_id = 900019693
+SELECT * FROM orders WHERE order_id = 900014784
+SELECT * FROM orders WHERE order_id = 900010834
+SELECT * FROM orders WHERE user_id = 129513
+SELECT * FROM orders WHERE user_id = 1933702
+SELECT * FROM orders WHERE user_id = 1074491
+SELECT * FROM orders WHERE user_id = 3626303
+SELECT * FROM orders WHERE user_id = 252496
+SELECT * FROM orders WHERE user_id = 1590173
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (1630857, 521239, 3198016, 2210129)
+SELECT * FROM orders WHERE user_id = 3096412
+SELECT * FROM orders WHERE user_id = 3926105
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3954609
+SELECT * FROM orders WHERE tenant_id = 'wayne-enterprises'
+SELECT * FROM orders WHERE user_id = 2864270
+SELECT * FROM orders WHERE order_id = 900004585
+SELECT * FROM orders WHERE user_id = 3486436
+SELECT * FROM orders WHERE order_id = 900015009
+SELECT * FROM orders WHERE user_id = 2513623
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 1762908
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 1688762
+SELECT * FROM orders WHERE user_id = 3387924
+SELECT * FROM orders WHERE user_id IN (3124329, 475783, 1758824, 2758412)
+SELECT * FROM orders WHERE user_id = 396930
+SELECT * FROM orders WHERE user_id = 2756314
+SELECT * FROM orders WHERE user_id = 200626
+SELECT * FROM orders WHERE order_id = 900007864
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2726938
+SELECT * FROM orders WHERE user_id = 2021605
+SELECT * FROM orders WHERE user_id = 999173
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 3040612
+SELECT * FROM orders WHERE user_id IN (1549222, 2453604, 2916101, 3457918)
+SELECT * FROM orders WHERE order_id = 900009302
+SELECT * FROM orders WHERE user_id = 3106345
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (1689907, 993569, 1721054, 3420642)
+SELECT * FROM orders WHERE order_id = 900012379
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE order_id = 900010393
+SELECT * FROM orders WHERE user_id = 2907732
+SELECT * FROM orders WHERE user_id = 2673114
+SELECT * FROM orders WHERE order_id = 900000420
+SELECT * FROM orders WHERE order_id = 900018029
+SELECT * FROM orders WHERE user_id = 3289192
+SELECT * FROM orders WHERE user_id = 3822671
+SELECT * FROM orders WHERE user_id = 1379198
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900015410
+SELECT * FROM orders WHERE user_id = 649180
+SELECT * FROM orders WHERE user_id IN (2446519, 3644567, 2159117, 949966)
+SELECT * FROM orders WHERE user_id = 2882853
+SELECT * FROM orders WHERE user_id = 3331066
+SELECT * FROM orders WHERE user_id = 2604689
+SELECT * FROM orders WHERE user_id IN (3514468, 3096412, 2431343, 3704182)
+SELECT * FROM orders WHERE user_id IN (64289, 3235776, 2644973, 1652119)
+SELECT * FROM orders WHERE user_id IN (1743205, 1881876, 707542, 2373289)
+SELECT * FROM orders WHERE order_id = 900016544
+SELECT * FROM orders WHERE order_id = 900015363
+SELECT * FROM orders WHERE user_id = 3561743
+SELECT * FROM orders WHERE user_id = 1435268
+SELECT * FROM orders WHERE user_id = 3557391
+SELECT * FROM orders WHERE user_id = 3011343
+SELECT * FROM orders WHERE user_id = 2377860
+SELECT * FROM orders WHERE order_id = 900016464
+SELECT * FROM orders WHERE user_id = 3324738
+SELECT * FROM orders WHERE user_id IN (3587132, 1546440, 1398156, 154326)
+SELECT * FROM orders WHERE user_id = 631692
+SELECT * FROM orders WHERE user_id = 209128
+SELECT * FROM orders WHERE user_id IN (3285797, 1092519, 3947652, 380757)
+SELECT * FROM orders WHERE user_id = 506814
+SELECT * FROM orders WHERE user_id = 3345643
+SELECT * FROM orders WHERE order_id = 900016033
+SELECT * FROM orders WHERE user_id = 1509853
+SELECT * FROM orders WHERE user_id = 875029
+SELECT * FROM orders WHERE order_id = 900007723
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 3020700
+SELECT * FROM orders WHERE user_id = 1780401
+SELECT * FROM orders WHERE order_id = 900000013
+SELECT * FROM orders WHERE tenant_id = 'tenant-6187'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900007909
+SELECT * FROM orders WHERE user_id = 2620628
+SELECT * FROM orders WHERE user_id = 1122839
+SELECT * FROM orders WHERE user_id IN (3725297, 1292000, 1340955, 1148092)
+SELECT * FROM orders WHERE user_id = 1586661
+SELECT * FROM orders WHERE order_id = 900016540
+SELECT * FROM orders WHERE user_id IN (3883394, 1026337, 1244895, 68780)
+SELECT * FROM orders WHERE user_id = 1125899
+SELECT * FROM orders WHERE user_id = 471284
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 299766
+SELECT * FROM orders WHERE user_id IN (3258776, 385750, 2360950, 2591645)
+SELECT * FROM orders WHERE order_id = 900000332
+SELECT * FROM orders WHERE user_id = 1211933
+SELECT * FROM orders WHERE user_id = 1745844
+SELECT * FROM orders WHERE user_id = 129649
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1541426
+SELECT * FROM orders WHERE order_id = 900008506
+SELECT * FROM orders WHERE tenant_id = 'tenant-7671'
+SELECT * FROM orders WHERE user_id = 116801
+SELECT * FROM orders WHERE user_id = 3926731
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 2969762
+SELECT * FROM orders WHERE user_id = 801720
+SELECT * FROM orders WHERE user_id = 488335
+SELECT * FROM orders WHERE user_id IN (2331654, 214880, 2457414, 645560)
+SELECT * FROM orders WHERE order_id = 900019413
+SELECT * FROM orders WHERE user_id = 1367963
+SELECT * FROM orders WHERE user_id = 2018797
+SELECT * FROM orders WHERE user_id = 2449685
+SELECT * FROM orders WHERE user_id = 728936
+SELECT * FROM orders WHERE user_id IN (1345666, 2910299, 1799296, 3109923)
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 470651
+SELECT * FROM orders WHERE user_id = 1068682
+SELECT * FROM orders WHERE user_id IN (3517583, 1035138, 1161802, 3222872)
+SELECT * FROM orders WHERE user_id = 3617342
+SELECT * FROM orders WHERE user_id = 3283066
+SELECT * FROM orders WHERE user_id IN (2538477, 188147, 2961467, 1927579)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id IN (3965867, 3285797, 748509, 2419417)
+SELECT * FROM orders WHERE user_id = 2821605
+SELECT * FROM orders WHERE user_id IN (2005732, 3418403, 1896693, 3521313)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1497717
+SELECT * FROM orders WHERE tenant_id = 'tenant-8439'
+SELECT * FROM orders WHERE order_id = 900000571
+SELECT * FROM orders WHERE order_id = 900005196
+SELECT * FROM orders WHERE order_id = 900000152
+SELECT * FROM orders WHERE user_id IN (679214, 1977853, 3768636, 1831686)
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE user_id IN (3274559, 2516514, 2308987, 2838542)
+SELECT * FROM orders WHERE user_id = 1107753
+SELECT * FROM orders WHERE tenant_id = 'tenant-5172'
+SELECT * FROM orders WHERE order_id = 900014820
+SELECT * FROM orders WHERE user_id IN (3601146, 3333901, 2484201, 243641)
+SELECT * FROM orders WHERE user_id = 185824
+SELECT * FROM orders WHERE user_id = 3082307
+SELECT * FROM orders WHERE user_id = 3855538
+SELECT * FROM orders WHERE user_id = 3477815
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id IN (3508281, 2784985, 3062389, 3767655)
+SELECT * FROM orders WHERE user_id = 3113404
+SELECT * FROM orders WHERE user_id = 2643414
+SELECT * FROM orders WHERE user_id IN (2618650, 3862385, 3919239, 425744)
+SELECT * FROM orders WHERE user_id = 1586300
+SELECT * FROM orders WHERE user_id = 3818241
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2709686
+SELECT * FROM orders WHERE user_id = 518679
+SELECT * FROM orders WHERE order_id = 900017476
+SELECT * FROM orders WHERE user_id IN (3378024, 198302, 1135914, 1513798)
+SELECT * FROM orders WHERE user_id = 3311442
+SELECT * FROM orders WHERE user_id IN (2641775, 346803, 1741178, 380667)
+SELECT * FROM orders WHERE user_id = 1947921
+SELECT * FROM orders WHERE user_id IN (2588442, 3054620, 3607039, 3903340)
+SELECT * FROM orders WHERE order_id = 900011182
+SELECT * FROM orders WHERE user_id = 2571000
+SELECT * FROM orders WHERE user_id = 2618462
+SELECT * FROM orders WHERE user_id = 556665
+SELECT * FROM orders WHERE user_id = 1872441
+SELECT * FROM orders WHERE user_id IN (1455908, 814755, 813906, 785244)
+SELECT * FROM orders WHERE order_id = 900003473
+SELECT * FROM orders WHERE user_id = 3498665
+SELECT * FROM orders WHERE user_id = 2792972
+SELECT * FROM orders WHERE user_id = 1951140
+SELECT * FROM orders WHERE user_id IN (2768133, 3277542, 2280629, 2030437)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1886601
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1792776
+SELECT * FROM orders WHERE user_id = 2370068
+SELECT * FROM orders WHERE user_id = 3360392
+SELECT * FROM orders WHERE user_id IN (746658, 3537445, 3378673, 1497483)
+SELECT * FROM orders WHERE user_id = 776953
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1985000
+SELECT * FROM orders WHERE user_id = 1513509
+SELECT * FROM orders WHERE order_id = 900009217
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 3984684
+SELECT * FROM orders WHERE user_id = 3697827
+SELECT * FROM orders WHERE user_id IN (1482025, 2586506, 3335317, 1995572)
+SELECT * FROM orders WHERE user_id IN (3436828, 2257591, 812767, 599874)
+SELECT * FROM orders WHERE user_id IN (2320107, 1157778, 1185388, 2163992)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1689454
+SELECT * FROM orders WHERE user_id IN (1561666, 3412868, 170801, 2775613)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2748941
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2765672
+SELECT * FROM orders WHERE order_id = 900014351
+SELECT * FROM orders WHERE user_id = 595545
+SELECT * FROM orders WHERE user_id = 3933965
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1835111
+SELECT * FROM orders WHERE user_id = 1101756
+SELECT * FROM orders WHERE user_id = 354614
+SELECT * FROM orders WHERE user_id = 2152933
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 1122511
+SELECT * FROM orders WHERE user_id = 283643
+SELECT * FROM orders WHERE order_id = 900003450
+SELECT * FROM orders WHERE user_id = 1430075
+SELECT * FROM orders WHERE user_id = 2319902
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 301164
+SELECT * FROM orders WHERE user_id = 53640
+SELECT * FROM orders WHERE user_id = 2659066
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 3248009
+SELECT * FROM orders WHERE order_id = 900018281
+SELECT * FROM orders WHERE user_id IN (3119825, 2410332, 306729, 3828423)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 539596
+SELECT * FROM orders WHERE user_id = 2015250
+SELECT * FROM orders WHERE user_id = 218918
+SELECT * FROM orders WHERE user_id = 324906
+SELECT * FROM orders WHERE user_id = 2673342
+SELECT * FROM orders WHERE order_id = 900005521
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id IN (1960757, 343363, 2522790, 546757)
+SELECT * FROM orders WHERE order_id = 900003562
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id IN (1434807, 3742835, 767559, 1098273)
+SELECT * FROM orders WHERE user_id = 451324
+SELECT * FROM orders WHERE user_id = 3757603
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 2058090
+SELECT * FROM orders WHERE user_id IN (3084998, 972128, 1404488, 1153334)
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id = 3910699
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 3025476
+SELECT * FROM orders WHERE user_id IN (1251388, 950515, 662864, 2428514)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 1544321
+SELECT * FROM orders WHERE user_id IN (3326946, 497463, 603962, 1357226)
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE user_id IN (3884409, 1589500, 3944251, 546162)
+SELECT * FROM orders WHERE user_id = 3580756
+SELECT * FROM orders WHERE user_id = 1192485
+SELECT * FROM orders WHERE user_id = 3277952
+SELECT * FROM orders WHERE user_id = 736513
+SELECT * FROM orders WHERE tenant_id = 'initech'
+SELECT * FROM orders WHERE user_id = 382267
+SELECT * FROM orders WHERE user_id IN (1132867, 3712432, 3338755, 918484)
+SELECT * FROM orders WHERE user_id = 3262347
+SELECT * FROM orders WHERE user_id = 747233
+SELECT * FROM orders WHERE user_id = 3599992
+SELECT * FROM orders WHERE user_id = 173872
+SELECT * FROM orders WHERE user_id = 3906650
+SELECT * FROM orders WHERE user_id = 1115439
+SELECT * FROM orders WHERE user_id = 3090526
+SELECT * FROM orders WHERE tenant_id = 'tenant-7830'
+SELECT * FROM orders WHERE user_id = 2955705
+SELECT * FROM orders WHERE user_id IN (1173260, 2188536, 2364430, 1649445)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 2114225
+SELECT * FROM orders WHERE order_id = 900015243
+SELECT * FROM orders WHERE user_id = 1508480
+SELECT * FROM orders WHERE user_id IN (222374, 103424, 186442, 2389962)
+SELECT * FROM orders WHERE user_id = 2965789
+SELECT * FROM orders WHERE user_id = 3480014
+SELECT * FROM orders WHERE user_id IN (91133, 3319157, 64318, 1671788)
+SELECT * FROM orders WHERE user_id = 3076533
+SELECT * FROM orders WHERE user_id IN (2453441, 2566362, 3560642, 3921039)
+SELECT * FROM orders WHERE user_id = 2679819
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE order_id = 900017344
+SELECT * FROM orders WHERE user_id = 1519919
+SELECT * FROM orders WHERE user_id = 83861
+SELECT * FROM orders WHERE user_id = 3053253
+SELECT * FROM orders WHERE user_id = 3190965
+SELECT * FROM orders WHERE user_id = 205294
+SELECT * FROM orders WHERE user_id = 2999939
+SELECT * FROM orders WHERE user_id IN (1387661, 1443296, 1231800, 2374125)
+SELECT * FROM orders WHERE tenant_id = 'tenant-5088'
+SELECT * FROM orders WHERE user_id = 2893449
+SELECT * FROM orders WHERE user_id = 2945270
+SELECT * FROM orders WHERE user_id = 105112
+SELECT * FROM orders WHERE user_id IN (412832, 344609, 924693, 3697366)
+SELECT * FROM orders WHERE order_id = 900011736
+SELECT * FROM orders WHERE user_id IN (863398, 1086303, 2973673, 2606189)
+SELECT * FROM orders WHERE user_id IN (1744015, 1840770, 2366545, 1881801)
+SELECT * FROM orders WHERE user_id = 770668
+SELECT * FROM orders WHERE order_id = 900004335
+SELECT * FROM orders WHERE user_id = 1810020
+SELECT * FROM orders WHERE tenant_id = 'tenant-4828'
+SELECT * FROM orders WHERE user_id = 3930921
+SELECT * FROM orders WHERE order_id = 900012933
+SELECT * FROM orders WHERE user_id IN (1302745, 1096416, 997868, 633824)
+SELECT * FROM orders WHERE user_id IN (3704977, 671978, 901398, 2694280)
+SELECT * FROM orders WHERE user_id IN (37738, 172143, 2818995, 1935779)
+SELECT * FROM orders WHERE user_id IN (3463856, 1874927, 967575, 393877)
+SELECT * FROM orders WHERE user_id = 1121551
+SELECT * FROM orders WHERE user_id = 603161
+SELECT * FROM orders WHERE user_id = 2820131
+SELECT * FROM orders WHERE order_id = 900008660
+SELECT * FROM orders WHERE order_id = 900003655
+SELECT * FROM orders WHERE user_id = 980742
+SELECT * FROM orders WHERE user_id = 1825714
+SELECT * FROM orders WHERE user_id = 2097968
+SELECT * FROM orders WHERE user_id IN (16942, 3527031, 3804593, 2873476)
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE order_id = 900006536
+SELECT * FROM orders WHERE user_id = 3789509
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (3757190, 3514911, 688496, 3518507)
+SELECT * FROM orders WHERE user_id = 608719
+SELECT * FROM orders WHERE order_id = 900001732
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 169459
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id = 1931844
+SELECT * FROM orders WHERE user_id IN (1125828, 733844, 412448, 3469877)
+SELECT * FROM orders WHERE user_id = 3461656
+SELECT * FROM orders WHERE user_id IN (2450862, 1802240, 3346288, 2098245)
+SELECT * FROM orders WHERE order_id = 900001082
+SELECT * FROM orders WHERE user_id = 3079133
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2206150
+SELECT * FROM orders WHERE user_id = 1210143
+SELECT * FROM orders WHERE user_id = 19134
+SELECT * FROM orders WHERE user_id = 741840
+SELECT * FROM orders WHERE user_id IN (168080, 2148392, 774625, 3380157)
+SELECT * FROM orders WHERE user_id IN (3063537, 3660368, 3560642, 1741499)
+SELECT * FROM orders WHERE user_id = 351567
+SELECT * FROM orders WHERE user_id = 2245255
+SELECT * FROM orders WHERE user_id IN (3165470, 3670093, 932347, 2471985)
+SELECT * FROM orders WHERE user_id = 3939545
+SELECT * FROM orders WHERE user_id IN (1822907, 956629, 2114897, 1191138)
+SELECT * FROM orders WHERE user_id = 3883474
+SELECT * FROM orders WHERE user_id = 1424638
+SELECT * FROM orders WHERE user_id IN (1440843, 1922893, 520925, 957303)
+SELECT * FROM orders WHERE user_id = 852462
+SELECT * FROM orders WHERE order_id = 900004827
+SELECT * FROM orders WHERE user_id = 3053966
+SELECT * FROM orders WHERE order_id = 900012487
+SELECT * FROM orders WHERE order_id = 900008434
+SELECT * FROM orders WHERE user_id = 793481
+SELECT * FROM orders WHERE user_id = 621021
+SELECT * FROM orders WHERE order_id = 900011903
+SELECT * FROM orders WHERE user_id = 348614
+SELECT * FROM orders WHERE user_id = 3975594
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1323380
+SELECT * FROM orders WHERE user_id = 3248924
+SELECT * FROM orders WHERE user_id = 3472701
+SELECT * FROM orders WHERE user_id = 993537
+SELECT * FROM orders WHERE user_id = 3595574
+SELECT * FROM orders WHERE user_id = 821807
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE order_id = 900015680
+SELECT * FROM orders WHERE user_id = 1750936
+SELECT * FROM orders WHERE user_id = 986755
+SELECT * FROM orders WHERE user_id = 2293350
+SELECT * FROM orders WHERE order_id = 900015125
+SELECT * FROM orders WHERE user_id = 1087355
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3481294
+SELECT * FROM orders WHERE user_id IN (2412276, 473395, 1448769, 3491721)
+SELECT * FROM orders WHERE user_id = 2331654
+SELECT * FROM orders WHERE user_id = 899760
+SELECT * FROM orders WHERE user_id IN (2516514, 2537779, 821325, 1731634)
+SELECT * FROM orders WHERE user_id = 3441507
+SELECT * FROM orders WHERE user_id = 1257388
+SELECT * FROM orders WHERE user_id = 955422
+SELECT * FROM orders WHERE user_id = 3633549
+SELECT * FROM orders WHERE user_id = 3046999
+SELECT * FROM orders WHERE order_id = 900013946
+SELECT * FROM orders WHERE order_id = 900007605
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 655221
+SELECT * FROM orders WHERE user_id = 481466
+SELECT * FROM orders WHERE user_id = 2716656
+SELECT * FROM orders WHERE user_id = 526431
+SELECT * FROM orders WHERE user_id = 3283740
+SELECT * FROM orders WHERE user_id IN (455100, 3669591, 749427, 2394159)
+SELECT * FROM orders WHERE tenant_id = 'umbrella'
+SELECT * FROM orders WHERE user_id = 2508405
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 1969726
+SELECT * FROM orders WHERE user_id = 1931146
+SELECT * FROM orders WHERE user_id = 397770
+SELECT * FROM orders WHERE user_id = 1881801
+SELECT * FROM orders WHERE user_id = 1369189
+SELECT * FROM orders WHERE user_id IN (1818556, 1372608, 92629, 1658518)
+SELECT * FROM orders WHERE user_id = 2673342
+SELECT * FROM orders WHERE tenant_id = 'stark-industries'
+SELECT * FROM orders WHERE tenant_id = 'tenant-8763'
+SELECT * FROM orders WHERE order_id = 900019797
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 1550232
+SELECT * FROM orders WHERE user_id = 1194511
+SELECT * FROM orders WHERE user_id = 2299550
+SELECT * FROM orders WHERE user_id = 773388
+SELECT * FROM orders WHERE user_id = 3499990
+SELECT * FROM orders WHERE order_id = 900002964
+SELECT * FROM orders WHERE user_id = 3371377
+SELECT * FROM orders WHERE user_id IN (473395, 1594280, 3601614, 1632542)
+SELECT * FROM orders WHERE user_id = 2152689
+SELECT * FROM orders WHERE user_id = 1146144
+SELECT * FROM orders WHERE user_id = 1110334
+SELECT * FROM orders WHERE user_id = 2656440
+SELECT * FROM orders WHERE user_id = 1467350
+SELECT * FROM orders WHERE user_id = 2290012
+SELECT * FROM orders WHERE user_id = 724032
+SELECT * FROM orders WHERE user_id IN (2941876, 2446768, 3769341, 2172604)
+SELECT * FROM orders WHERE user_id IN (3838752, 82222, 414570, 3282304)
+SELECT * FROM orders WHERE order_id = 900017410
+SELECT * FROM orders WHERE user_id = 404834
+SELECT * FROM orders WHERE user_id = 1027451
+SELECT * FROM orders WHERE user_id = 103423
+SELECT * FROM orders WHERE user_id IN (3827981, 2327438, 1816490, 3605462)
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900003665
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 2744064
+SELECT * FROM orders WHERE user_id = 2449775
+SELECT * FROM orders WHERE user_id = 11856
+SELECT * FROM orders WHERE user_id = 1047243
+SELECT * FROM orders WHERE user_id = 1757047
+SELECT * FROM orders WHERE user_id IN (2104254, 1048553, 516994, 2172011)
+SELECT * FROM orders WHERE order_id = 900003461
+SELECT * FROM orders WHERE order_id = 900013249
+SELECT * FROM orders WHERE user_id IN (3501521, 3033685, 1663495, 3772446)
+SELECT * FROM orders WHERE user_id = 1907214
+SELECT * FROM orders WHERE user_id = 3523965
+SELECT * FROM orders WHERE user_id = 2981880
+SELECT * FROM orders WHERE user_id = 2940629
+SELECT * FROM orders WHERE user_id = 3185843
+SELECT * FROM orders WHERE user_id = 3518512
+SELECT * FROM orders WHERE user_id IN (2429467, 1341240, 3810627, 96106)
+SELECT * FROM orders WHERE user_id = 3537596
+SELECT * FROM orders WHERE order_id = 900002983
+SELECT * FROM orders WHERE user_id = 2519426
+SELECT * FROM orders WHERE user_id IN (3257640, 1372436, 2865931, 3480966)
+SELECT * FROM orders WHERE user_id IN (1594956, 539161, 1698828, 1829726)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 278077
+SELECT * FROM orders WHERE user_id IN (3719216, 1739887, 2562619, 3612289)
+SELECT * FROM orders WHERE tenant_id = 'tenant-3201'
+SELECT * FROM orders WHERE user_id = 901757
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE user_id = 3829956
+SELECT * FROM orders WHERE order_id = 900004791
+SELECT * FROM orders WHERE user_id = 772787
+SELECT * FROM orders WHERE user_id = 3267615
+SELECT * FROM orders WHERE tenant_id = 'hooli'
+SELECT * FROM orders WHERE user_id = 816455
+SELECT * FROM orders WHERE user_id = 246989
+SELECT * FROM orders WHERE order_id = 900004237
+SELECT * FROM orders WHERE order_id = 900006293
+SELECT * FROM orders WHERE user_id = 2477397
+SELECT * FROM orders WHERE user_id = 3306400
+SELECT * FROM orders WHERE user_id = 639730
+SELECT * FROM orders WHERE user_id = 3620457
+SELECT * FROM orders WHERE user_id IN (1587196, 1487487, 256237, 140543)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id = 3213123
+SELECT * FROM orders WHERE user_id = 1438469
+SELECT * FROM orders WHERE user_id = 193114
+SELECT * FROM orders WHERE tenant_id = 'tenant-8423'
+SELECT * FROM orders WHERE user_id = 2512580
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id IN (559101, 2355525, 2659066, 1175853)
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 267112
+SELECT * FROM orders WHERE user_id = 1775192
+SELECT * FROM orders WHERE user_id = 262554
+SELECT * FROM orders WHERE user_id = 2105530
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE order_id = 900003016
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE user_id = 2574990
+SELECT * FROM orders WHERE order_id = 900013680
+SELECT * FROM orders WHERE user_id = 3554861
+SELECT * FROM orders WHERE order_id = 900012890
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id = 3672379
+SELECT * FROM orders WHERE user_id = 1359146
+SELECT * FROM orders WHERE user_id = 2977363
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE user_id IN (1216710, 974675, 1725154, 3121185)
+SELECT * FROM orders WHERE user_id = 785348
+SELECT * FROM orders WHERE user_id IN (516767, 1677099, 143161, 1026337)
+SELECT * FROM orders WHERE user_id IN (3127587, 1944613, 866632, 2698223)
+SELECT * FROM orders WHERE user_id = 3170094
+SELECT * FROM orders WHERE user_id = 1664710
+SELECT * FROM orders WHERE order_id = 900016070
+SELECT * FROM orders WHERE user_id IN (3939545, 2148136, 3061674, 570506)
+SELECT * FROM orders WHERE user_id = 1663448
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT count(*) FROM orders WHERE region = 'us-east'
+SELECT * FROM orders WHERE order_id = 900018994
+SELECT * FROM orders WHERE user_id = 101029
+SELECT * FROM orders WHERE order_id = 900010085
+SELECT count(*) FROM orders WHERE region = 'us-west'
+SELECT * FROM orders WHERE user_id IN (1870445, 1444995, 188711, 1607244)
+SELECT * FROM orders WHERE user_id = 3415974
+SELECT * FROM orders WHERE user_id = 3829731
+SELECT * FROM orders WHERE user_id = 3010423
+SELECT * FROM orders WHERE user_id = 2275258
+SELECT * FROM orders WHERE user_id = 1680010
+SELECT * FROM orders WHERE user_id IN (353121, 933499, 2285772, 3509639)
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id IN (3505412, 3343506, 2252389, 3281527)
+SELECT * FROM orders WHERE user_id = 1616323
+SELECT count(*) FROM orders WHERE region = 'eu-west'
+SELECT * FROM orders WHERE order_id = 900004851
+SELECT * FROM orders WHERE user_id IN (2943663, 339918, 2367840, 747287)
+SELECT * FROM orders WHERE user_id = 3813546
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE tenant_id = 'tenant-5622'
+SELECT * FROM orders WHERE order_id = 900009769
+SELECT * FROM orders WHERE tenant_id = 'acme-global'
+SELECT * FROM orders WHERE tenant_id = 'northwind'
+SELECT * FROM orders WHERE order_id = 900007241
+SELECT * FROM orders WHERE order_id = 900010186
+SELECT * FROM orders WHERE user_id IN (1065309, 136187, 3840977, 2937339)
+SELECT * FROM orders WHERE user_id = 259696
+SELECT * FROM orders WHERE user_id = 2312177
+SELECT count(*) FROM orders WHERE region = 'ap-south'
+SELECT * FROM orders WHERE user_id IN (2232721, 3991155, 3944018, 1352367)

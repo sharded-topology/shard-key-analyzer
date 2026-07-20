@@ -1,0 +1,63 @@
+{
+  "keyspace": "commerce",
+  "shards": {
+    "-40": {
+      "keyspace": "commerce",
+      "name": "-40",
+      "shard": {
+        "primary_alias": {
+          "cell": "zone1",
+          "uid": 100
+        },
+        "key_range": {
+          "end": "QA=="
+        },
+        "is_primary_serving": true
+      }
+    },
+    "40-80": {
+      "keyspace": "commerce",
+      "name": "40-80",
+      "shard": {
+        "primary_alias": {
+          "cell": "zone1",
+          "uid": 101
+        },
+        "key_range": {
+          "start": "QA==",
+          "end": "gA=="
+        },
+        "is_primary_serving": true
+      }
+    },
+    "80-c0": {
+      "keyspace": "commerce",
+      "name": "80-c0",
+      "shard": {
+        "primary_alias": {
+          "cell": "zone1",
+          "uid": 102
+        },
+        "key_range": {
+          "start": "gA==",
+          "end": "wA=="
+        },
+        "is_primary_serving": true
+      }
+    },
+    "c0-": {
+      "keyspace": "commerce",
+      "name": "c0-",
+      "shard": {
+        "primary_alias": {
+          "cell": "zone1",
+          "uid": 103
+        },
+        "key_range": {
+          "start": "wA=="
+        },
+        "is_primary_serving": true
+      }
+    }
+  }
+}
